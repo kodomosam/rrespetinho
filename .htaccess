@@ -1,0 +1,8 @@
+DirectoryIndex index.php
+
+# Caso o servidor não aceite o comando Options -Indexes, 
+# ele pode gerar erro 500. Se continuar o erro, apague a linha abaixo:
+Options -Indexes
+
+
+

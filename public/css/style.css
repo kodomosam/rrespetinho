@@ -1,0 +1,35 @@
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: 'Segoe UI', sans-serif; background: #f4f7f6; scroll-behavior: smooth; }
+.container { width: 92%; max-width: 1200px; margin: 0 auto; }
+
+/* HEADER FIXO */
+.header-site { background: #c1121f; padding: 12px 0; position: sticky; top: 0; z-index: 2000; }
+.header-flex { display: flex; justify-content: space-between; align-items: center; }
+.logo { color: #fff; text-decoration: none; font-size: 1.4rem; font-weight: bold; }
+.nav-topo a { color: #fff; text-decoration: none; font-size: 0.85rem; background: rgba(0,0,0,0.1); padding: 5px 12px; border-radius: 20px; }
+
+/* CATEGORIAS FIXAS ABAIXO DO HEADER */
+.categorias-atalho { background: #fff; padding: 10px 0; position: sticky; top: 51px; z-index: 1900; box-shadow: 0 4px 10px rgba(0,0,0,0.1); }
+.atalho-flex { display: flex; justify-content: center; gap: 15px; list-style: none; overflow-x: auto; }
+.atalho-flex a { text-decoration: none; color: #444; font-size: 0.7rem; font-weight: 700; text-transform: uppercase; text-align: center; }
+.icon-cat { display: block; font-size: 1.1rem; margin-bottom: 3px; color: #c1121f; }
+
+/* SLIDER */
+.slider-container { width: 100%; height: 350px; overflow: hidden; position: relative; background: #000; border-radius: 12px; margin: 20px auto; }
+.slide img { width: 100%; height: 350px; object-fit: cover; opacity: 0.7; }
+.slide-caption { position: absolute; bottom: 15%; left: 5%; color: #fff; text-shadow: 2px 2px 4px #000; }
+
+/* GRID E CARDS */
+.sessao-categoria { padding-top: 110px; margin-top: -110px; }
+.titulo-sessao { margin: 40px 0 20px; font-size: 1.3rem; display: flex; align-items: center; gap: 10px; }
+.titulo-sessao span { color: #c1121f; font-weight: bold; }
+.grid-produtos { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 20px; }
+.produto-card { background: #fff; border-radius: 12px; overflow: hidden; box-shadow: 0 4px 15px rgba(0,0,0,0.08); display: flex; flex-direction: column; }
+.img-container img { width: 100%; height: 180px; object-fit: cover; }
+.produto-info { padding: 15px; text-align: center; flex-grow: 1; }
+.preco { display: block; margin: 10px 0; font-weight: bold; color: #c1121f; font-size: 1.25rem; }
+.btn-add { background: #c1121f; color: #fff; text-decoration: none; padding: 10px; border-radius: 8px; display: block; font-weight: bold; }
+
+/* CARRINHO FLUTUANTE */
+.carrinho-flutuante { position: fixed; bottom: 25px; right: 25px; background: #c1121f; color: #fff; width: 60px; height: 60px; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 1.5rem; text-decoration: none; box-shadow: 0 5px 20px rgba(0,0,0,0.3); z-index: 2500; }
+.badge-carrinho { position: absolute; top: 0; right: 0; background: #ffc107; color: #000; font-size: 0.7rem; font-weight: bold; width: 22px; height: 22px; border-radius: 50%; display: flex; align-items: center; justify-content: center; border: 2px solid #c1121f; }

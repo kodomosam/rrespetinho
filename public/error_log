@@ -1,0 +1,28 @@
+[21-Dec-2025 12:16:01 America/Fortaleza] PHP Warning:  require_once(/home1/castingc/public_html/donrafaelloweb/public/../app/models/Product.php): Failed to open stream: No such file or directory in /home1/castingc/public_html/donrafaelloweb/public/index.php on line 4
+[21-Dec-2025 12:16:01 America/Fortaleza] PHP Fatal error:  Uncaught Error: Failed opening required '/home1/castingc/public_html/donrafaelloweb/public/../app/models/Product.php' (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home1/castingc/public_html/donrafaelloweb/public/index.php:4
+Stack trace:
+#0 {main}
+  thrown in /home1/castingc/public_html/donrafaelloweb/public/index.php on line 4
+[21-Dec-2025 12:16:11 America/Fortaleza] PHP Warning:  require_once(/home1/castingc/public_html/donrafaelloweb/public/../app/models/Product.php): Failed to open stream: No such file or directory in /home1/castingc/public_html/donrafaelloweb/public/index.php on line 4
+[21-Dec-2025 12:16:11 America/Fortaleza] PHP Fatal error:  Uncaught Error: Failed opening required '/home1/castingc/public_html/donrafaelloweb/public/../app/models/Product.php' (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home1/castingc/public_html/donrafaelloweb/public/index.php:4
+Stack trace:
+#0 {main}
+  thrown in /home1/castingc/public_html/donrafaelloweb/public/index.php on line 4
+[21-Dec-2025 12:18:52 America/Fortaleza] PHP Warning:  require_once(/home1/castingc/public_html/donrafaelloweb/public/../app/models/Product.php): Failed to open stream: No such file or directory in /home1/castingc/public_html/donrafaelloweb/public/index.php on line 8
+[21-Dec-2025 12:18:52 America/Fortaleza] PHP Fatal error:  Uncaught Error: Failed opening required '/home1/castingc/public_html/donrafaelloweb/public/../app/models/Product.php' (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home1/castingc/public_html/donrafaelloweb/public/index.php:8
+Stack trace:
+#0 {main}
+  thrown in /home1/castingc/public_html/donrafaelloweb/public/index.php on line 8
+[21-Dec-2025 12:25:04 America/Fortaleza] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'ativo' in 'where clause' in /home1/castingc/public_html/donrafaelloweb/app/models/Product.php:9
+Stack trace:
+#0 /home1/castingc/public_html/donrafaelloweb/app/models/Product.php(9): PDO->query('SELECT * FROM p...')
+#1 /home1/castingc/public_html/donrafaelloweb/public/index.php(6): Product::all()
+#2 {main}
+  thrown in /home1/castingc/public_html/donrafaelloweb/app/models/Product.php on line 9
+[21-Dec-2025 12:26:53 America/Fortaleza] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'ativo' in 'where clause' in /home1/castingc/public_html/donrafaelloweb/app/models/Product.php:9
+Stack trace:
+#0 /home1/castingc/public_html/donrafaelloweb/app/models/Product.php(9): PDO->query('SELECT * FROM p...')
+#1 /home1/castingc/public_html/donrafaelloweb/public/index.php(10): Product::all()
+#2 {main}
+  thrown in /home1/castingc/public_html/donrafaelloweb/app/models/Product.php on line 9
+[21-Dec-2025 12:39:55 America/Fortaleza] PHP Parse error:  Unclosed '(' on line 42 in /home1/castingc/public_html/donrafaelloweb/public/index.php on line 43
